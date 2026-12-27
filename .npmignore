@@ -1,0 +1,27 @@
+# Project Secrets & Config
+.env
+.npmrc
+.gemini/
+.git/
+.vscode/
+
+# Assets & Media
+assets/*.png
+assets/*.mp4
+output/
+screenshots/
+media/
+
+# Deep Analysis Workspaces
+workspaces/
+temp/
+tmp/
+
+# Logs & Debugging
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Node Modules (managed by package manager)
+node_modules/
